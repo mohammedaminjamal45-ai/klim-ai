@@ -1,54 +1,29 @@
 mod batcher;
-use axum::{routing::post, Json, Router, Extension};
-use batcher::{KlimBatcher, UserRequest};
-use serde::Deserialize;
+use batcher::{KlimEngine, TokenPayload};
 use std::sync::Arc;
-use std::time::Instant;
-
-// This is the incoming data format our web server expects from the internet
-#[derive(Deserialize)]
-struct IncomingPrompt {
-    text: String,
-}
+use std::time::Duration;
 
 #[tokio::main]
 async fn main() {
-    println!("⚡ Klim AI Version 1.0 Engine Initializing...");
+    println!("⚡ Klim AI Systems Architecture Engine Online.");
     
-    // 1. Create our core optimization traffic cop
-    let batcher = Arc::new(KlimBatcher::new());
-    let batcher_clone = Arc::clone(&batcher);
+    let engine = Arc::new(KlimEngine::new());
+    let engine_clone = Arc::clone(&engine);
 
-    // 2. Fire up the background optimization loop thread
     tokio::spawn(async move {
-        batcher_clone.run_optimization_loop().await;
+        engine_clone.run_kernel_orchestration().await;
     });
 
-    // 3. Build our live web routing engine mapping to /prompt
-    let app = Router::new()
-        .route("/prompt", post(handle_incoming_web_prompt))
-        .layer(Extension(batcher));
+    println!("📥 Injecting 500 asynchronous deep-learning token segments...");
 
-    // 4. Open up a live internet socket gateway on Port 3000
-    let listener = tokio::net::TcpListener::bind("127.0.0.1:3000").await.unwrap();
-    println!("📡 LIVE PRODUCTION GATEWAY ACTIVE on http://127.0.0");
-    println!("📥 Ready to capture real enterprise traffic streams...\n");
+    for stream_idx in 1..=500 {
+        engine.enqueue_tokens(TokenPayload {
+            stream_id: stream_idx,
+            // Fixed line: Generates an array of real numerical tokens representing words
+            tokens: vec![101, 2054, 2003, 1037, 3452, 102], 
+        });
+    }
 
-    // Start serving live web traffic continuously
-    axum::serve(listener, app).await.unwrap();
-}
-
-// This handles actual web requests sent by users or external apps
-async fn handle_incoming_web_prompt(
-    Extension(batcher): Extension<Arc<KlimBatcher>>,
-    Json(payload): Json<IncomingPrompt>,
-) -> &'static str {
-    // Intercept the real web text and safely slide it into the batcher queue
-    batcher.add_request(UserRequest {
-        client_id: String::from("live_web_client"),
-        input_text: payload.text,
-        timestamp: Instant::now(),
-    });
-
-    "🚀 [Klim AI] Payload intercepted, packed into the buffer queue, and optimized."
+    tokio::time::sleep(Duration::from_millis(50)).await;
+    println!("🏁 Engine loop finalized securely. Systems in hot standby.");
 }
