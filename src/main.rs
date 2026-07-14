@@ -1,5 +1,3 @@
-cat > src/main.rs << 'EOF'
-// src/main.rs
 mod batcher;
 mod config;
 
@@ -29,29 +27,23 @@ struct PromptResponse {
 
 #[tokio::main]
 async fn main() -> anyhow::Result<()> {
-    // Initialize logging
     tracing_subscriber::fmt::init();
     tracing::info!("⚡ Klim AI Version 1.0 Engine Initializing...");
     
-    // Load config
     let config = KlimConfig::default();
     tracing::info!("📋 Config loaded: batch_size={}, max_wait={}ms", config.batch_size, config.max_wait_ms);
     
-    // Create the batcher
     let batcher = Arc::new(KlimBatcher::new(config.clone()).await?);
     
-    // Spawn optimization loop
     let batcher_clone = Arc::clone(&batcher);
     tokio::spawn(async move {
         batcher_clone.run_optimization_loop().await;
     });
     
-    // Build router
     let app = Router::new()
         .route("/prompt", post(handle_incoming_web_prompt))
         .with_state(batcher);
     
-    // Start server
     let listener = tokio::net::TcpListener::bind("127.0.0.1:3000").await?;
     tracing::info!("📡 LIVE PRODUCTION GATEWAY ACTIVE on http://127.0.0.1:3000");
     tracing::info!("📥 Ready to capture real enterprise traffic streams...\n");
@@ -65,7 +57,6 @@ async fn handle_incoming_web_prompt(
     State(batcher): State<Arc<KlimBatcher>>,
     Json(payload): Json<IncomingPrompt>,
 ) -> Json<PromptResponse> {
-    // Add request to queue
     let request = UserRequest::new(
         String::from("live_web_client"),
         payload.text,
@@ -92,4 +83,3 @@ async fn handle_incoming_web_prompt(
         }
     }
 }
-EOF
