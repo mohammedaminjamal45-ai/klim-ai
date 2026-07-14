@@ -2,12 +2,34 @@
 name = "klim-ai"
 version = "1.0.0"
 edition = "2021"
+authors = ["Mohammed Amin Jamal Derow"]
+description = "Klim - 2-3x faster AI inference on NVIDIA GPUs"
+license = "MIT"
 
 [dependencies]
-# The core async engine we already use
+# Web & Async
 tokio = { version = "1.0", features = ["full"] }
-# The high-performance 2026 web framework
 axum = "0.7"
-# Tools to let us handle raw web text inputs securely
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
+
+# AI & GPU
+tch = { version = "0.17", features = ["cuda"] }
+tokenizers = "0.19"
+
+# Utilities
+anyhow = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+futures = "0.3"
+rayon = "1.8"
+num_cpus = "1.16"
+
+# Metrics
+prometheus = { version = "0.13", features = ["process"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
