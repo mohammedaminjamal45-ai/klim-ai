@@ -1,0 +1,11 @@
+C:\Users\solut\Desktop\klim.ai\target\debug\deps\torch_sys-4f17a66c5b2e4ab0.d: C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\lib.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\cuda.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\io.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\traits.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\c_generated.rs
+
+C:\Users\solut\Desktop\klim.ai\target\debug\deps\libtorch_sys-4f17a66c5b2e4ab0.rlib: C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\lib.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\cuda.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\io.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\traits.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\c_generated.rs
+
+C:\Users\solut\Desktop\klim.ai\target\debug\deps\libtorch_sys-4f17a66c5b2e4ab0.rmeta: C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\lib.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\cuda.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\io.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\traits.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\c_generated.rs
+
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\lib.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\cuda.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\io.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\traits.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\torch-sys-0.17.0\src\c_generated.rs:

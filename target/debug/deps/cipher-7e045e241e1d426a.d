@@ -1,0 +1,12 @@
+C:\Users\solut\Desktop\klim.ai\target\debug\deps\cipher-7e045e241e1d426a.d: C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\lib.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\block.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\errors.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_core.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_wrapper.rs
+
+C:\Users\solut\Desktop\klim.ai\target\debug\deps\libcipher-7e045e241e1d426a.rlib: C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\lib.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\block.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\errors.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_core.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_wrapper.rs
+
+C:\Users\solut\Desktop\klim.ai\target\debug\deps\libcipher-7e045e241e1d426a.rmeta: C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\lib.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\block.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\errors.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_core.rs C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_wrapper.rs
+
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\lib.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\block.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\errors.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_core.rs:
+C:\Users\solut\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_wrapper.rs:
